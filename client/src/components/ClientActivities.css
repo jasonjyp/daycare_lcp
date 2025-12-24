@@ -1,0 +1,172 @@
+.client-activities {
+  width: 100%;
+}
+
+.activities-header {
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.activities-header h1 {
+  color: #333;
+  font-size: 2rem;
+}
+
+.activities-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.activity-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.activity-section h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.section-description {
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.category-group {
+  margin-bottom: 2rem;
+}
+
+.category-title {
+  color: #2563eb;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.activity-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: all 0.2s;
+}
+
+.activity-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);
+}
+
+.activity-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.activity-description {
+  color: #666;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.participation-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.participation-btn {
+  flex: 1;
+  padding: 0.625rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.active-btn {
+  color: #059669;
+}
+
+.active-btn:hover {
+  border-color: #059669;
+  background-color: #f0fdf4;
+}
+
+.active-btn.selected {
+  background-color: #10b981;
+  color: white;
+  border-color: #10b981;
+}
+
+.passive-btn {
+  color: #d97706;
+}
+
+.passive-btn:hover {
+  border-color: #d97706;
+  background-color: #fffbeb;
+}
+
+.passive-btn.selected {
+  background-color: #f59e0b;
+  color: white;
+  border-color: #f59e0b;
+}
+
+.checkbox-btn {
+  color: #2563eb;
+  width: 100%;
+}
+
+.checkbox-btn:hover {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.checkbox-btn.selected {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+@media (max-width: 768px) {
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-section {
+    padding: 1.5rem;
+  }
+}
+
+

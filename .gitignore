@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+*.log
+dist/
+build/
+server/database.db
+server/database.db-journal
+.vscode/
+.idea/
+
+
